@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Meu Carrinho</title>
+
+    <link
+      rel="shortcut icon"
+      href="media/icons8-shopping-cart-96.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="main.css" />
+
+    <style>
+      body {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Itens no Carrinho</h1>
+    <div id="lista"></div>
+    <p class="total" id="total"></p>
+    <button onclick="limparCarrinho()">Esvaziar Carrinho</button>
+
+    <script src="carrinho.js"></script>
+  </body>
+</html>
